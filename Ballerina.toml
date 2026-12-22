@@ -1,0 +1,9 @@
+[package]
+org = "kavishannipun"
+name = "repo_insight"
+version = "0.1.0"
+distribution = "2201.14.2"
+title = "repo-insight"
+
+[build-options]
+sticky = true

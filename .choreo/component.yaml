@@ -1,0 +1,50 @@
+schemaVersion: 1.2
+
+endpoints:
+  - name: repo-insight-chat
+    displayName: Repo Insight Agent
+    service:
+      basePath: /
+      port: 8090
+    type: REST
+    networkVisibilities:
+      - Public
+
+configurations:
+  env:
+    - name: BAL_CONFIG_VAR_OPENAI_API_KEY
+      valueFrom:
+        configForm:
+          displayName: OpenAI API Key
+          required: true
+          type: secret
+    - name: BAL_CONFIG_VAR_PINECONE_SERVICE_URL
+      valueFrom:
+        configForm:
+          displayName: Pinecone Service URL
+          required: true
+          type: string
+    - name: BAL_CONFIG_VAR_PINECONE_TOP_K
+      valueFrom:
+        configForm:
+          displayName: Pinecone Top K
+          required: true
+          type: number
+    - name: BAL_CONFIG_VAR_PINECONE_NAMESPACE
+      valueFrom:
+        configForm:
+          displayName: Pinecone Namespace
+          required: true
+          type: string
+    - name: BAL_CONFIG_VAR_PINECONE_API_KEY
+      valueFrom:
+        configForm:
+          displayName: Pinecone API Key
+          required: true
+          type: secret
+    - name: BAL_CONFIG_VAR_GITHUB_PAT
+      valueFrom:
+        configForm:
+          displayName: GitHub PAT
+          required: true
+          type: secret
